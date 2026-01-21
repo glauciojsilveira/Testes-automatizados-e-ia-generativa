@@ -1,10 +1,8 @@
-# Testes Automatizados e IA Generativa
+# Testes Automatizados e IA Generativa by GLAUCIO
 
-👋 Seja bem-vindo(a)!
+👋 Seja bem-vindo(a)! ❤️
 
-É muito bom tê-lo(a) aqui. Tenho certeza que você vai amar esse curso. ❤️
-
-## O que você vai aprender?
+## O que esta sendo usado e testado
 
 - Básico de engenharia de prompt
 - Técnicas avançadas de engenharia de prompt
